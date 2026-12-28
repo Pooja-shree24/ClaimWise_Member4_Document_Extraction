@@ -1,0 +1,6 @@
+ABC Motors Repair Garage
+TAX INVOICE
+Invoice No: INV-2048
+Invoice Date: 20/11/2026
+Vehicle Number: TN09AB1234
+Grand Total: Rs. 25,000.00
